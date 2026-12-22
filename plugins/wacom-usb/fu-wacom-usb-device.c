@@ -913,6 +913,12 @@ fu_wacom_usb_device_add_modules(FuWacomUsbDevice *self, GError **error)
 			fu_device_set_name(FU_DEVICE(module), "Sub CPU Module");
 			fu_device_set_version_raw(FU_DEVICE(module), ver);
 			break;
+		case FU_WACOM_USB_MODULE_FW_TYPE_EXTERNAL_FLASH:
+			module = fu_wacom_usb_module_external_flash_new(FU_DEVICE(self));
+			fu_device_add_child(FU_DEVICE(self), FU_DEVICE(module));
+			fu_device_set_name(FU_DEVICE(module), "External Flash Module");
+			fu_device_set_version_raw(FU_DEVICE(module), ver);
+			break;
 		case FU_WACOM_USB_MODULE_FW_TYPE_MAIN:
 			fu_device_set_version_raw(FU_DEVICE(self), ver);
 			break;

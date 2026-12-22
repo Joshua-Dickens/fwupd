@@ -44,6 +44,7 @@ enum FuWacomUsbModuleFwType {
     EmrCorrection = 0x02,
     BluetoothHid  = 0x03,
     Scaler        = 0x04,
+    ExternalFlash = 0x05,
     BluetoothId6  = 0x06,
     TouchId7      = 0x07,
     BluetoothId9  = 0x09,

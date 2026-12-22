@@ -18,6 +18,7 @@ plugin_builtin_wac = static_library(
     'fu-wacom-usb-module-bluetooth.c',
     'fu-wacom-usb-module-bluetooth-id6.c',
     'fu-wacom-usb-module-bluetooth-id9.c',
+    'fu-wacom-usb-module-external-flash.c',
     'fu-wacom-usb-module-scaler.c',
     'fu-wacom-usb-module-sub-cpu.c',
     'fu-wacom-usb-module-touch.c',
